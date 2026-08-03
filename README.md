@@ -1,8 +1,10 @@
 # RUReallyLocked
 
-Accountability partner matching for college students — because discipline is easier with someone to answer to.
+Accountability partner matching for college students because discipline is easier with someone to answer to.
 
-RUReallyLocked pairs you with an accountability partner based on shared goals (running, calling family, LeetCode, whatever you're trying to stick to). Check in daily to keep your streak alive. Miss a day, and you owe your partner collateral — you set the stakes.
+RUReallyLocked pairs you with an accountability partner based on shared goals (running, calling family, LeetCode, whatever you're trying to stick to). Check in daily to keep your streak alive. Miss a day, and you owe your partner collateral...
+
+and you set the stakes.
 
 ## Table of Contents
 
